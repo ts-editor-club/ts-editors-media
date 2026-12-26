@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TS Editors Media</title>
+<meta name="claude:search" content="A multi-page website for a video editing and digital marketing business. Visitors tap a service to see its starting price in rupees, then tap the price to open a WhatsApp enquiry. Alternating black and white sections with blue accents.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+:root{--dark:#000;--light:#fff;--ink:#0a1024;--mute:#536080;--sky:#45d4f5;--blue:#1f62c9;--line:#dbe2f0;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:clamp(1.9rem,4vw,2.6rem)}p{margin:0 0 12px}
+.in{max-width:1100px;margin:0 auto;padding:0 20px}section{padding:72px 0}.dk{background:var(--dark);color:#fff}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sky),#3b8ee8);color:#000;border:0;border-radius:10px;padding:12px 22px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.ghost{background:none;color:#fff;border:2px solid #ffffff66}:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.pg[hidden]{display:none}.pg{animation:in .4s}.top{position:sticky;top:0;z-index:5}nav a[aria-current]{color:var(--sky)}nav{padding-bottom:10px}@media(max-width:600px){nav img{width:100%;height:48px;object-fit:contain;object-position:left}}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:14px}nav img{height:62px;margin-right:auto}nav a{color:#fff;text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:end;padding-top:24px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);font-weight:800}.hero h1 span{color:var(--sky)}.copy{align-self:center;padding-bottom:48px}.copy p{color:#c4cde6;max-width:48ch}.copy .btn{margin:0 8px 10px 0}
+.stage{position:relative;justify-self:center;width:100%;max-width:470px;align-self:end}
+.stage::before{content:"";position:absolute;inset:8% 0 0;border-radius:50% 50% 0 0;background:radial-gradient(circle at 50% 45%,#1f62c9,#07153a 62%,transparent 72%)}
+.stage img{position:relative;display:block;width:100%}
+.chip{position:absolute;width:56px;height:56px;border-radius:16px;display:grid!important;place-items:center;background:#fff;color:var(--blue);font-size:1.4rem;box-shadow:0 10px 26px #0008;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.ticker{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,var(--sky),#3b8ee8);color:#000;font-weight:600;padding:12px 0}.ticker div{display:inline-block;animation:run 28s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.copy{padding-bottom:0}}
+</style>
+<div class="top dk"><nav class="in"><img src="logo.png" alt="TS Editors Media"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#works">Works</a><a href="#contact">Contact</a></nav></div>
+<div class="pg" data-p="home"><header class="dk">
+<div class="in hero">
+<div class="copy"><h1>Videos and marketing that get you <span>noticed.</span></h1>
+<p>Video shooting, editing, branding, design, ads and SEO from one team.</p>
+<a class="btn" href="#services">See prices</a><a class="btn ghost" href="https://wa.me/917904396500?text=Hi%20TS%20Editors%20Media%2C%20I%20want%20to%20know%20about%20your%20services." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp us</a></div>
+<div class="stage"><img src="hero.webp" alt="Owner of TS Editors Media in sunglasses and a rust-coloured shirt">
+<i class="fa-solid fa-play chip" style="left:0;top:16%" aria-hidden="true"></i><i class="fa-solid fa-video chip" style="right:0;top:10%;animation-delay:-1s" aria-hidden="true"></i><i class="fa-solid fa-bullhorn chip" style="left:0;bottom:24%;animation-delay:-2s" aria-hidden="true"></i><i class="fa-solid fa-chart-line chip" style="right:0;bottom:34%;animation-delay:-3s" aria-hidden="true"></i></div>
+</div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="tk"></div></div>
+</div>
+<main>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:28px;align-items:start}
+.svc{border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s}.svc:hover,.svc.open{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 14px 32px #1f62c926}
+.svc>button{all:unset;display:block;cursor:pointer;width:100%}.svc>button:focus-visible{outline:3px solid var(--blue);outline-offset:6px}
+.svc .i{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#000;color:var(--sky);font-size:1.4rem;margin-bottom:14px}
+.svc h3{font-size:1.3rem}.svc p{color:var(--mute)}.svc .more{color:var(--blue);font-weight:600}
+.price{display:block;margin-top:14px;background:#000;color:#fff;border-radius:12px;padding:14px 16px;text-decoration:none;animation:in .3s}.price[hidden]{display:none}
+.price b{display:block;font:800 1.9rem "Bricolage Grotesque",sans-serif;color:var(--sky)}.price small{display:block;color:#c4cde6}.price span{display:block;margin-top:8px;font-weight:600;color:#4be37f}
+@keyframes in{from{opacity:.2;transform:translateY(-8px)}}
+</style>
+<div class="pg" data-p="services"><section><div class="in"><h2>Our services</h2><p>Tap a service to see its price. Tap the price to ask us on WhatsApp.</p>
+<div class="grid" id="list"></div>
+<p style="margin-top:20px;color:var(--mute);font-size:.9rem">Prices are indicative starting rates. Your final quote depends on length, quantity and location.</p></div></section>
+<style>
+#planner label{display:block;font-weight:600;margin-bottom:6px}
+#planner select,#planner input{width:100%;max-width:360px;margin-bottom:16px;font:inherit;padding:11px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:120px 1fr 100px;gap:12px;align-items:center;margin:8px 0;font-variant-numeric:tabular-nums}.bar{height:14px;border-radius:7px;background:var(--blue);transition:width .5s}.row span:last-child{text-align:right}
+</style>
+<section id="planner"><div class="in"><h2>Plan your budget</h2><p>One possible split of a monthly budget. An illustration, not a forecast.</p>
+<label for="goal">Main goal</label><select id="goal"><option value="0">Get more enquiries</option><option value="1">Sell products online</option><option value="2">Become better known</option></select>
+<label for="budget">Monthly budget (₹)</label><input id="budget" type="number" min="0" step="5000" value="50000"><div id="split" aria-live="polite"></div></div></section>
+</div>
+<div class="pg" data-p="about"><style>
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}@media(max-width:760px){.ab{grid-template-columns:1fr}}
+.yrs{font:800 clamp(5rem,14vw,9rem)/1 "Bricolage Grotesque",sans-serif;color:var(--sky)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px;padding:0;list-style:none}.tags li{border:1px solid #2a3660;border-radius:30px;padding:8px 16px;transition:transform .25s,background .25s}.tags li:hover{transform:translateY(-4px);background:#1f62c9}
+.cam{text-align:center}.cam svg{width:100%;max-width:440px;animation:bob 5s ease-in-out infinite;cursor:pointer}.cam button{all:unset;display:block;width:100%}.cam button:focus-visible{outline:3px solid var(--sky)}
+.cam .lens{transform-origin:215px 150px;transition:transform .5s}.cam button:hover .lens{transform:scale(1.07) rotate(25deg)}
+.cam .flash{opacity:0}.cam .shot .flash{animation:flash .6s}@keyframes flash{15%{opacity:1}}.rec{animation:blink 1.2s steps(2) infinite}@keyframes blink{50%{opacity:.15}}
+</style>
+<section class="dk"><div class="in ab">
+<div><h2>Experience</h2><div><span class="yrs" id="yrs">3</span> <b>years in the work</b></div>
+<h3>Owner's skills</h3><ul class="tags"><li>Video editing</li><li>Graphic design</li></ul>
+<h3>Software we use</h3><ul class="tags"><li>Adobe software</li><li>DaVinci Resolve</li></ul></div>
+<div class="cam"><button type="button" id="cam" aria-label="Take a shot with the camera">
+<svg viewBox="0 0 400 270" aria-hidden="true">
+<path d="M40 70h80l30-40h120l30 40h60q20 0 20 20v140q0 20-20 20H40q-20 0-20-20V90q0-20 20-20z" fill="#1a2138" stroke="#45d4f5" stroke-width="3"/>
+<rect x="20" y="85" width="70" height="165" rx="18" fill="#0d1224"/><rect x="55" y="54" width="44" height="16" rx="5" fill="#45d4f5"/><rect x="180" y="42" width="60" height="22" rx="6" fill="#05070f"/>
+<circle class="rec" cx="340" cy="100" r="8" fill="#ff4757"/>
+<g class="lens"><circle cx="215" cy="150" r="92" fill="#05070f" stroke="#c9d3ee" stroke-width="6"/><circle cx="215" cy="150" r="66" fill="#0d1c48" stroke="#45d4f5" stroke-width="4"/><circle cx="215" cy="150" r="36" fill="#1f62c9"/><circle cx="194" cy="128" r="13" fill="#fff" opacity=".75"/></g>
+<rect class="flash" width="400" height="270" fill="#fff"/></svg></button>
+<h3 style="margin-top:14px">Sony Alpha M2</h3><p>Our camera for video shoots. Tap it to take a shot.</p></div></div></section>
+<style>
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}ol li{border-top:4px solid var(--blue);padding-top:14px}ol i{color:var(--blue);font-size:1.6rem;display:block;margin-bottom:8px}
+</style>
+<section><div class="in"><h2>How we work</h2><ol>
+<li><i class="fa-solid fa-comments"></i><b>Listen.</b> You tell us the goal, budget and deadline.</li>
+<li><i class="fa-solid fa-pen-ruler"></i><b>Plan.</b> We agree the scope, price and number of changes.</li>
+<li><i class="fa-solid fa-clapperboard"></i><b>Create.</b> We shoot, edit, design or set up the campaign.</li>
+<li><i class="fa-solid fa-paper-plane"></i><b>Deliver.</b> You review, we refine, and it goes live.</li></ol></div></section>
+</div>
+<style>
+.cover{position:relative;overflow:hidden;border-radius:22px;padding:56px 24px;text-align:center;background:linear-gradient(120deg,#07153a,#1f62c9,#07153a);background-size:220% 100%;animation:sweep 7s ease-in-out infinite alternate;color:#fff}
+@keyframes sweep{to{background-position:100% 0}}.cover i.big{font-size:3.4rem;color:var(--sky);display:block;margin-bottom:12px;animation:bob 4s ease-in-out infinite}
+.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}.wk a{display:block;border:1px solid #2a3660;border-radius:14px;padding:18px;color:#fff;text-decoration:none;transition:transform .25s}.wk a:hover{transform:translateY(-6px);border-color:var(--sky)}
+</style>
+<div class="pg" data-p="works"><section class="dk" style="min-height:90vh"><div class="in"><h2>Our works</h2>
+<div class="cover"><i class="fa-solid fa-folder-open big" aria-hidden="true"></i><h3>Work Drive File</h3><p>Watch our videos and designs.</p>
+<a class="btn" href="https://drive.google.com/drive/folders/10h2XdO7ybT3WyFwqejsgmkzOtBs_rA4h" target="_blank" rel="noopener">Explore Work Drive File</a></div>
+<div class="wk" id="wk"></div></div></section></div>
+<div class="pg" data-p="contact"><style>
+.cts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:24px 0}
+.cts a{display:block;border:1px solid #2a3660;border-radius:14px;padding:20px;color:#fff;text-decoration:none;overflow-wrap:anywhere}.cts a:hover{border-color:var(--sky)}.cts i{font-size:1.6rem;color:var(--sky);display:block;margin-bottom:8px}.cts b{display:block}
+</style>
+<section id="contact" class="dk"><div class="in"><h2>Let's talk</h2><div class="cts">
+<a href="tel:+917824961176"><i class="fa-solid fa-phone"></i><b>Call</b>+91 78249 61176</a>
+<a href="https://wa.me/917904396500" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><b>WhatsApp</b>+91 79043 96500</a>
+<a href="mailto:tseditorclub@gmail.com"><i class="fa-solid fa-envelope"></i><b>Email</b>tseditorclub@gmail.com</a></div>
+<style>#eq{display:grid;gap:12px;max-width:520px;margin-top:8px}#eq[hidden]{display:none}#eq input,#eq textarea{font:inherit;padding:11px;border-radius:8px;border:1px solid #34416a;background:#0c1226;color:#fff}</style>
+<form id="eq" hidden><h3>Send an enquiry</h3><input id="en" placeholder="Your name" aria-label="Your name" required maxlength="80"><input id="ep" placeholder="Phone number" aria-label="Phone number" required maxlength="20"><textarea id="em" rows="4" placeholder="What do you need?" aria-label="What do you need?" required maxlength="1000"></textarea><button class="btn">Send</button><p id="es" role="status"></p></form>
+<p>© 2026 TS Editors Media</p></div></section>
+</div>
+</main>
+<script>
+// Edit your prices here: [icon, service, description, price in rupees, unit]
+const S=[
+["film","Video editing","Reels, YouTube videos, ads and wedding films.",[800,2500],"per short video"],
+["gem","Branding","Logo, colours and a consistent look for your business.",10000,"per starter package"],
+["palette","Graphic design","Posters, thumbnails and social media creatives.",500,"per design"],
+["bullseye","Ads running","Meta and Google ad setup and management.",8000,"per month, ad spend extra"],
+["video","Video shooting","Product, business and event shoots.",10000,"per day"],
+["magnifying-glass-chart","SEO optimization","Help customers find you on Google.",10000,"per month"]];
+const $=i=>document.getElementById(i),rs=n=>Array.isArray(n)?n.map(rs).join(" – "):"₹"+n.toLocaleString("en-IN");
+$("list").innerHTML=S.map(([ic,n,d,p,u],i)=>{const msg=encodeURIComponent(`Hi TS Editors Media, I need ${n} (${Array.isArray(p)?"price":"starting price"} ${rs(p)} ${u}). Please tell me the full details.`);
+return `<div class="svc"><button type="button" aria-expanded="false" aria-controls="p${i}"><span class="i"><i class="fa-solid fa-${ic}"></i></span><h3>${n}</h3><p>${d}</p><span class="more">Show price</span></button><a class="price" id="p${i}" hidden href="https://wa.me/917904396500?text=${msg}" target="_blank" rel="noopener"><small>${Array.isArray(p)?"Price range":"Starting from"}</small><b>${rs(p)}</b><small>${u}</small><span><i class="fa-brands fa-whatsapp"></i> Ask on WhatsApp</span></a></div>`}).join("");
+document.querySelectorAll(".svc>button").forEach(b=>b.onclick=()=>{const a=b.nextElementSibling;a.hidden=!a.hidden;b.setAttribute("aria-expanded",!a.hidden);b.parentNode.classList.toggle("open",!a.hidden);b.querySelector(".more").textContent=a.hidden?"Show price":"Hide price"});
+$("tk").textContent=S.map(s=>s[1]).join("  •  ").concat("  •  ").repeat(8);
+const names=["Paid ads","SEO","Social media","Video & design"],mix=[[40,30,15,15],[50,15,20,15],[25,15,30,30]];
+$("split").innerHTML=names.map(n=>`<div class="row"><span>${n}</span><div><div class="bar"></div></div><span></span></div>`).join("");
+function draw(){const b=Math.max(0,+$("budget").value||0);mix[+$("goal").value].forEach((p,i)=>{const r=$("split").children[i];r.querySelector(".bar").style.width=p+"%";r.lastElementChild.textContent=rs(Math.round(b*p/100))})}
+$("goal").onchange=$("budget").oninput=draw;draw();
+$("cam").onclick=function(){this.classList.remove("shot");void this.offsetWidth;this.classList.add("shot")};
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&"IntersectionObserver" in window){new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();let n=0;$("yrs").textContent=n;const t=setInterval(()=>{$("yrs").textContent=++n;if(n>=3)clearInterval(t)},350)},{threshold:.6}).observe($("yrs"))}
+const pages=["home","services","about","works","contact"];
+function route(){const h=location.hash.slice(1),p=pages.includes(h)?h:"home";document.querySelectorAll(".pg").forEach(e=>e.hidden=e.dataset.p!==p);document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo({top:0,behavior:"instant"})}
+addEventListener("hashchange",route);route();
+// Backend: these calls work only when the site runs on server.py
+const api=(u,o)=>fetch(u,o).then(r=>{if(!r.ok)throw 0;return r.json()});
+api("api/content").then(d=>{d.prices.forEach(x=>{const i=S.findIndex(s=>s[1]===x.name);if(i<0)return;const a=$("p"+i);a.querySelector("b").textContent=x.price;a.querySelector("small").textContent="Price";a.href="https://wa.me/917904396500?text="+encodeURIComponent(`Hi TS Editors Media, I need ${x.name} (${x.price} ${S[i][4]}). Please tell me the full details.`)});
+d.works.forEach(w=>{if(!/^https:\/\//.test(w.url))return;const a=document.createElement("a");a.href=w.url;a.target="_blank";a.rel="noopener";a.textContent="▶ "+w.title;$("wk").append(a)});$("eq").hidden=false}).catch(()=>{});
+$("eq").onsubmit=e=>{e.preventDefault();api("api/enquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:$("en").value,phone:$("ep").value,message:$("em").value})}).then(()=>{$("eq").reset();$("es").textContent="Sent. We will contact you."}).catch(()=>$("es").textContent="Could not send. Please use WhatsApp.")};
+</script>
+</body>
+</html>
